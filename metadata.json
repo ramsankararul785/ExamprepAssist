@@ -1,0 +1,6 @@
+{
+  "name": "AI Exam Prep Companion",
+  "description": "An intelligent, high-performance study companion featuring AI-personalized planners, notes summaries, interactive quizzes, focus timers, flashcards, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
